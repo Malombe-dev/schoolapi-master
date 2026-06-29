@@ -10,7 +10,7 @@ Each day has:
 - **Test it (Insomnia)** — how to verify it works before moving on
 - **Checkpoint** — a short list to confirm you're ready for the next day
 
-> ⚠️ **Do not skip the Test it sections.** Each day depends on the previous day's code actually working. If a route doesn't behave as described, stop and fix it before moving on.
+>  **Do not skip the Test it sections.** Each day depends on the previous day's code actually working. If a route doesn't behave as described, stop and fix it before moving on.
 
 ---
 
@@ -61,15 +61,7 @@ school-api/
 
 > **Note on naming:** the folder is called `model` (singular) and `controller` (singular) and `middleware`, but `routes` (plural). This matches the exact `require()` paths used throughout this project (e.g. `require('../model/SchoolDb')`, `require('../controller/teacherController')`). Keep these exact, singular/plural included, or every `require()` statement in this course will throw `Cannot find module`.
 
-### 3. A note on this course's fixed bugs
 
-The original draft of this project had a handful of small bugs: a few typos, a couple of routes pointing at the wrong function, and some inconsistent HTTP status codes (e.g. returning `500` for a "not found" case instead of `404`).
-
-**This README teaches the corrected version.** Everywhere a fix was made, you'll see a callout box like this:
-
-> 🛠 **Fix note:** explains exactly what was wrong in the original draft and why the corrected version is better.
-
-These aren't hypothetical — they're the kind of mistakes every backend developer makes early on. Day 11 is dedicated to hunting bugs like these on purpose.
 
 ---
 
